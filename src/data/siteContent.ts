@@ -1,3 +1,10 @@
+import heroCinematicImg from '../assets/images/hero_softener_cinematic_1795848787543.jpg';
+import installedSystemImg from '../assets/images/editorial_installed_system_1795848788101.jpg';
+import technicianServiceImg from '../assets/images/technician_maintenance_service_1795848789594.jpg';
+import resinCloseupImg from '../assets/images/resin_media_closeup_1795848790650.jpg';
+import valveRepairImg from '../assets/images/control_valve_repair_1795848790878.jpg';
+import commercialPlantImg from '../assets/images/commercial_water_plant_1795848791889.jpg';
+
 export type ServiceOption =
   | 'Water Softener Installation'
   | 'Routine Maintenance'
@@ -32,12 +39,12 @@ export const BUSINESS_CONTACT = {
 };
 
 export const SITE_IMAGES = {
-  heroCinematic: '/src/assets/images/hero_softener_cinematic_1795848787543.jpg',
-  installedSystem: '/src/assets/images/editorial_installed_system_1795848788101.jpg',
-  technicianService: '/src/assets/images/technician_maintenance_service_1795848789594.jpg',
-  resinCloseup: '/src/assets/images/resin_media_closeup_1795848790650.jpg',
-  valveRepair: '/src/assets/images/control_valve_repair_1795848790878.jpg',
-  commercialPlant: '/src/assets/images/commercial_water_plant_1795848791889.jpg',
+  heroCinematic: heroCinematicImg,
+  installedSystem: installedSystemImg,
+  technicianService: technicianServiceImg,
+  resinCloseup: resinCloseupImg,
+  valveRepair: valveRepairImg,
+  commercialPlant: commercialPlantImg,
 } as const;
 
 export interface WaterConcern {
